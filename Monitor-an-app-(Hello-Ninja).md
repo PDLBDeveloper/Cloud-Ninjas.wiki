@@ -12,6 +12,11 @@ cf login -a api.run.pivotal.io
 
 ## Push 
 git clone https://github.com/FollowJack/Hello-Ninja.git
-//Optional: compile it locally ./gradlew
+
+Run it with:
+> > > ./gradlew clean; ./gradlew assemble; cf push
 
 ## Monitor App
+See pivotal web overview
+See Logs
+See running app
