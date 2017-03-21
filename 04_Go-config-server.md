@@ -11,6 +11,7 @@ Config Server : library for config server
 - create config service project
 - enable config server 
 - add local path for gitclone of configs
+- bind message to application
 
 gradle bootRun
 
