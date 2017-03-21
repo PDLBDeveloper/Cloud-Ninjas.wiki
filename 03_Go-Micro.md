@@ -16,7 +16,7 @@ Dependencies:
 
 What IDE do you use?
 
-## Full Service go
+## Step by step
 - open main file
 - create entity "Reservation" 
 - create RepositoryRestResource "ReservationRepository"
