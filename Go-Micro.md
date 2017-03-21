@@ -23,3 +23,4 @@ What IDE do you use?
 - create CommandLineRunner "DummyCommandLineRunner"
 - create and inject test dummy data 
 
+gradle bootRun
