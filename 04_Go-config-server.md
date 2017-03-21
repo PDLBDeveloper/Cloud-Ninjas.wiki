@@ -6,23 +6,14 @@ Service
 
 Dependencies:
 
-Web : web support
-JPA : used for h2 embedded db
-Actuator : monitor and manage your application
-Config Client : client for our config server
-Eureka Discovery : service discovery using spring-cloud-netflix and Eureka
-Stream Rabbit : messaging with RabbitMQ
-ZipKin Client : Zipkin helps gather timing data needed to troubleshoot latency problems in microservice architectures. It manages both the collection and lookup of this data.
-Rest : Get all the Rest repositories 👍
-What IDE do you use?
+Config Server : library for config server 
 
-Full Service go
+## Config service go
 
-open main file
-create entity "Reservation"
-create RepositoryRestResource "ReservationRepository"
-create CommandLineRunner "DummyCommandLineRunner"
-create and inject test dummy data
+create config service project
+enable config server 
+add local path for gitclone of configs
+
 gradle bootRun
 
 Well done. Congratulations 👍
