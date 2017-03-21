@@ -2,17 +2,15 @@ Let's create our Config Server.
 
 Go [Spring magic box](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/04_Go-config-server)
 
-Service
-
+## Service
 Dependencies:
 
 Config Server : library for config server 
 
-## Config service go
-
-create config service project
-enable config server 
-add local path for gitclone of configs
+## Step by step
+- create config service project
+- enable config server 
+- add local path for gitclone of configs
 
 gradle bootRun
 
