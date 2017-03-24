@@ -6,10 +6,12 @@ Let's create a message broker.
 - enable receiver (carsharing-reservation-service) for messages
 - create message processor which handles incoming messages and stores them to db
 
+- start rabbitmq server
 
-
-TODO
-
+POST to 
+> http://localhost:9999/reservations 
+> //with body 
+> { "reservationName" : "MHP AWESOME" }
 
 Thanks to hystrix - faulback strategy implemented :)
 
