@@ -8,7 +8,8 @@ Go [Spring magic box](https://start.spring.io/)
 ## Service
 Dependencies:
 
-Config Server : library for config server 
+Eureka server : 
+Config client : 
 
 ## Step by step
 - create config service project
