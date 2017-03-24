@@ -13,6 +13,6 @@ POST to
 > //with body 
 > { "reservationName" : "MHP AWESOME" }
 
-Thanks to hystrix - faulback strategy implemented :)
+Thanks to rabbitmq - messages are send :)
 
 Well done. Congratulations 👍
