@@ -10,9 +10,11 @@ Config Server : library for config server
 ## Step by step
 - create config service project
 - enable config server 
-- add local path for gitclone of configs
+- add local path/git url for gitclone of configs
 - bind message to application
 
 gradle bootRun
+
+Now you can dynamically change configs for every connected service. 
 
 Well done. Congratulations 👍
