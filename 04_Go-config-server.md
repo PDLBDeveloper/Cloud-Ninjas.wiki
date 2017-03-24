@@ -18,7 +18,7 @@ gradle bootRun
 Now you can dynamically change configs for every connected service. 
 Try change configs for config server.
 POST to /refresh
-    curl -d{} http://localhost:8000/refresh 
+`` curl -d{} http://localhost:8000/refresh 
 Thanks to actuator - properties changed :)
 
 Well done. Congratulations 👍
