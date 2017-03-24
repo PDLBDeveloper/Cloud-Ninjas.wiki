@@ -12,23 +12,19 @@ Eureka server :
 Config client : 
 
 ## Step by step
-- create config service project
-- enable config server 
-- add local path/git url for gitclone of configs
-- bind message to application
+- create eureka service project
+- enable eureka server 
+- add config server url and application name
+- enable discovery client in carsharing service 
 
 gradle bootRun
+> Eureka server runs default on 8761
 
-Now you can dynamically change configs for every connected service. 
-Try change configs for config server.
 
-POST to /refresh
+Go to http://localhost:8761 to see binded services
 
-`` 
-curl -d{} http://localhost:8000/refresh 
-``
 
-Thanks to actuator - properties changed :)
+Thanks to eureka server - services registered :)
 
 Well done. Congratulations 👍
 
