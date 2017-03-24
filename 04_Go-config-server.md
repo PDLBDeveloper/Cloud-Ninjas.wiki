@@ -1,6 +1,6 @@
 Let's create our Config Server.
 
-Go [Spring magic box](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/04_Go-config-server)
+Go [Spring magic box](https://start.spring.io/)
 
 ## Service
 Dependencies:
