@@ -21,16 +21,16 @@ HATEOAS :
 - create reservation-client project
 - enable discovery client
 - add config server url and application name
-- enable discovery client in carsharing service 
+- TODO
 
 gradle bootRun
 > Reservation-client (Edge service) runs on 9999
 
 
-Go to http://localhost:8761 to see binded services
+Go to http://localhost:9999/carsharing-reservation-service/reservations to see reservations
 
 
-Thanks to eureka server - services registered :)
+Thanks to zuul proxy - API gateway created :)
 
 Well done. Congratulations 👍
 
