@@ -5,7 +5,7 @@ Our roadmap:
 - [Our mission: Make [???] great again!](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/Our-mission:-Make-%5B%3F%3F%3F%5D-great!)
 - [Go microservice](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/Go-Micro)
 - [Config service FTW!](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/04_Go-config-server)
-- [Service registry and discover](05_Service registry and discover)
-- [Edge Service or how to open services to puplic](05_Service registry and discover)
+- [Service registry and discover](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/05_Service-registry-and-discover)
+- [Edge Service or how to open services to puplic](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/06_Reservation-client-as-edge-service)
 - Be creative 👍 
 
