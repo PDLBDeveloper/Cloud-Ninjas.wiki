@@ -6,13 +6,11 @@ Introduction to web services
 - Marketplace
 
 ## Login CLI
-> cf --version
-
-> cf login -a api.run.pivotal.io
-
-> // enter your email 
-
-> // enter your password
+``` cf --version
+cf login -a api.run.pivotal.io
+// enter your email 
+// enter your password
+```
 
 ## Push 
 git clone https://github.com/FollowJack/Hello-Ninja.git
