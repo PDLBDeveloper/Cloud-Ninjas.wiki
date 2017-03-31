@@ -14,7 +14,7 @@ cf login -a api.run.pivotal.io
 ```
 
 ## Push 
-git clone https://github.com/FollowJack/Hello-Ninja.git
+git clone https://github.com/FollowJack/Cloud-Ninja.git
 
 Run it with:
 ``` 
