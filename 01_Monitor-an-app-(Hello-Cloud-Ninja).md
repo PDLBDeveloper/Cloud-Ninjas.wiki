@@ -7,8 +7,11 @@ Introduction to web services
 
 ## Login CLI
 > cf --version
+
 > cf login -a api.run.pivotal.io
+
 > // enter your email 
+
 > // enter your password
 
 ## Push 
