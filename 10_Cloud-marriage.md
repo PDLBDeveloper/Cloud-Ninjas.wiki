@@ -1,0 +1,24 @@
+Let's push all the apps to our cloud.
+
+Go [Cloud foundry]() TODO
+
+## Services
+- app
+- config
+- registry 
+...
+
+
+## Step by step
+- get all the jars
+- still logged in? 
+- push them all
+- celebrate
+
+Now you can see any application we build here so far in action. 
+
+Try to run, kill and scale or just whatever you want to do with the cloud.
+
+Thanks to Spring/Cloud Foundry - apps deployed and mantained :)
+
+Well done. Congratulations 👍
