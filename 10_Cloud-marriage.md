@@ -19,6 +19,6 @@ Now you can see any application we build here so far in action.
 
 Try to run, kill and scale or just whatever you want to do with the cloud.
 
-Thanks to Spring/Cloud Foundry - apps deployed and mantained :)
+Thanks to Spring/Cloud Foundry - apps deployed and maintained :)
 
 Well done. Congratulations 👍
