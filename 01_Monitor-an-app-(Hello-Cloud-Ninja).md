@@ -6,7 +6,8 @@ Introduction to web services
 - Marketplace
 
 ## Login CLI
-``` cf --version
+``` 
+cf --version
 cf login -a api.run.pivotal.io
 // enter your email 
 // enter your password
