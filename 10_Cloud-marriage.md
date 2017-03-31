@@ -11,7 +11,7 @@ Go [Cloud foundry]() TODO
 
 ## Step by step
 - get all the jars
-- still logged in? 
+- still logged in to cloud foundry? 
 - push them all
 - celebrate
 
