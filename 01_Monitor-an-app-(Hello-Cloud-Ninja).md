@@ -16,10 +16,8 @@ cf login -a api.run.pivotal.io
 ## Push 
 git clone https://github.com/FollowJack/Cloud-Ninja.git
 
-Run it with:
+Time is come to push that app:
 ``` 
-./gradlew clean; 
-./gradlew assemble; 
 cf push
 ``` 
 
