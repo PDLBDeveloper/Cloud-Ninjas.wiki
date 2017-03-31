@@ -24,9 +24,10 @@ cf push
 ``` 
 
 ## Monitor App
-See pivotal web overview
-See logs
-See running app
+- See pivotal web overview.
+- See logs.
+- See running app.
+
 
 Thanks to cloud foundry - cloud enabled :)
 
