@@ -5,7 +5,7 @@ Introduction to web services
 - Development
 - Marketplace
 
-## Login CLI
+## Login to CLI
 ``` 
 cf --version
 cf login -a api.run.pivotal.io
@@ -13,13 +13,16 @@ cf login -a api.run.pivotal.io
 // enter your password
 ```
 
-## Push 
+## Push into Cloud Foundry
+// repository for hello world nodejs app
 git clone https://github.com/FollowJack/Cloud-Ninja.git
 
 Time is come to push that app:
 ``` 
 cf push
 ``` 
+// Details about the app are described in manifest.yml
+Automatic build pack detection will do the rest and build our app onto the servers.
 
 ## Monitor App
 - See pivotal web overview.
