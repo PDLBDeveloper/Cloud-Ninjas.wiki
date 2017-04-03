@@ -9,9 +9,11 @@ Let's create a message broker.
 - start rabbitmq server
 
 POST to 
-> http://localhost:9999/reservations 
-> //with body 
-> { "reservationName" : "MHP AWESOME" }
+```
+http://localhost:9999/reservations 
+//with body 
+{ "reservationName" : "MHP AWESOME" }
+```
 
 Thanks to rabbitmq - messages are send :)
 
