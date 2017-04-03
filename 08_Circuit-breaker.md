@@ -2,6 +2,8 @@ What happens when no service available. We have to be failure tolerant.
 
 Let's create a circuit breaker.
 
+We use our last project (client).
+
 ## Step by step
 - enable client for circuit breaker
 - add fallback method
