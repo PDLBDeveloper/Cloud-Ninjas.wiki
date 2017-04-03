@@ -13,16 +13,14 @@ Dependencies:
 - bind message to application
 
 Test it with: 
-
+``
 gradle bootRun
+``
 
 Now you can dynamically change configs for every connected service. 
 Try change configs for config server.
-
-Change in git
-
-
-POST to /refresh
+- change a property in git
+- POST to /refresh
 
 `` 
 curl -d{} http://localhost:8000/refresh 
