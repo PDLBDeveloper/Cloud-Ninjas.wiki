@@ -1,13 +1,13 @@
 Let's push all the apps to our cloud.
 
-Go [Cloud foundry]() TODO
+Go [Cloud foundry](https://login.run.pivotal.io/)
 
 ## Services
 - app
 - config
 - registry 
-...
-
+- client
+- rabbitmq
 
 ## Step by step
 - get all the jars
