@@ -1,18 +1,10 @@
 ## Vision
-Nice user friendly [???] service for our great [???]. 
+Nice user friendly carsharing/bikesharing/plainsharing/machinery/3Dprinting/cook/whatever service. 
 
-## Architecture MVP v1:
-- View
-- [???]-Service
+## Architecture MVP:
+- Reservation-Service
 
-### View: 
-- Table with editing options for [???] entries
-
-### [???]-Service
-- Add/edit/remove [???] entries
-
-
-Notes: 
-We get it already! Microservices help you build smaller, singly-focused services, quicker. They scale out. They’re more agile because individual teams can deliver them at their own pace. They work well in the cloud because they’re smaller, and benefit from elastic, horizontal scaling. But what about the complexity? There’s a cost associated with adding services and coordinating the interactions between them. In this talk, we’ll look at Spring Cloud, which builds atop Spring Boot and the Netflix OSS stack, and see how it lets you easily integrate service-discovery, security, reliability patterns like the circuit breaker, and centralized and journaled property configuration (and more) to more quickly build microservices that scale.
-
-find out what Netflix, Alibaba, Ticketmaster, and countless other organizations already know: Spring Cloud handles the non-functional requirements associated with adopting microservices to enable them to progress quickly.
+## Technology stack
+- Spring Boot
+- Spring Cloud
+- Netflix OSS Stack
