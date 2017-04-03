@@ -7,9 +7,8 @@ Go [Spring magic box](https://start.spring.io/)
 
 ## Service
 Dependencies:
-
-Eureka server : 
-Config client : 
+- Eureka server : server where microservices can register themselves so others can discover them
+- Config client : Get configs from config server
 
 ## Step by step
 - create eureka service project
