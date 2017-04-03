@@ -22,5 +22,5 @@ Dependencies:
 
 gradle bootRun
 
-Well done - our reservation service is ready.
-Congratulations 👍 
+Thanks to spring boot - our reservation service is ready in nearly no time.
+Well done. Congratulations 👍 
