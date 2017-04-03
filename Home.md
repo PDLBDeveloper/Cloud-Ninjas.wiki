@@ -9,6 +9,6 @@ Our roadmap:
 - [Edge service or how to expose services to puplic](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/06_Reservation-client-as-edge-service)
 - [API gateway to heaven](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/07_API-gateway)
 - [Murphy's law](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/08_Circuit-breaker)
-- [MQTT - connecting machines](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/09_Message-broker)
+- [AMQT - connecting machines](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/09_Message-broker)
 - Be creative 👍 
 
