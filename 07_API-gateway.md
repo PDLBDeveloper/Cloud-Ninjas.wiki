@@ -1,5 +1,8 @@
 Let's create a rest service which only displays the reservation names.
 
+We use our last project (client).
+
+## Step by step
 - create resttemplate
 - inject resttemplate
 - get names from carsharing-reservation-service
