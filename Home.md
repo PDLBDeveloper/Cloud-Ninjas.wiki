@@ -2,7 +2,7 @@
 
 Our roadmap:
 - [Monitor an app (Hello cloud ninja)](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/01_Monitor-an-app-(Hello-Cloud-Ninja))
-- [Our mission: Make [???] great again!](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/Our-mission:-Make-%5B%3F%3F%3F%5D-great!)
+- [Our mission: Make sharing great again!](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/02_Our-mission:-Make-sharing-great-again!)
 - [Go microservice](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/Go-Micro)
 - [Config service FTW!](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/04_Go-config-server)
 - [Service registry and discover](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/05_Service-registry-and-discover)
