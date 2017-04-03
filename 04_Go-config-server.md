@@ -9,7 +9,7 @@ Dependencies:
 ## Step by step
 - create config service project
 - enable config server 
-- add local path/git url for gitclone of configs
+- add local path/git url for gitclone of configs https://github.com/FollowJack/carsharing-config.git
 - bind message to application
 
 Test it with: 
