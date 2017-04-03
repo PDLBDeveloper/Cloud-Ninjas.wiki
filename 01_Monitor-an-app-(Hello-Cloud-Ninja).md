@@ -22,7 +22,7 @@ Time is come to push that app:
 ``` 
 cf push
 ``` 
-Details about the app are described in manifest.yml .
+Details (app name, memory size, path to jar, etc.) about the app are described in manifest.yml .
 
 Automatic build pack detection will do the rest and build our app onto the servers.
 
