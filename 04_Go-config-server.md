@@ -1,11 +1,10 @@
-Let's create our Config Server.
+Let's create our config server.
 
 Go [Spring magic box](https://start.spring.io/)
 
 ## Service
 Dependencies:
-
-Config Server : library for config server 
+- Config Server : library for config server 
 
 ## Step by step
 - create config service project
@@ -13,10 +12,15 @@ Config Server : library for config server
 - add local path/git url for gitclone of configs
 - bind message to application
 
+Test it with: 
+
 gradle bootRun
 
 Now you can dynamically change configs for every connected service. 
 Try change configs for config server.
+
+Change in git
+
 
 POST to /refresh
 
