@@ -1,5 +1,8 @@
-Let's create a rest service which only displays the reservation names.
+What if we want to enrich our API?
 
+What if we want only part of our information exposed? 
+
+Let's create a rest service which only displays the reservation names.
 We use our last project (client).
 
 ## Step by step
