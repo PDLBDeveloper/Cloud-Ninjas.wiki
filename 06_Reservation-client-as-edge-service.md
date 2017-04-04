@@ -18,9 +18,10 @@ Dependencies:
 
 ## Step by step
 - create reservation-client project
+- add application properties for name and config uri
+- change application to bootstrap.properties
 - enable discovery client
-- add config server url and application name
-- TODO
+- enable zuul proxy
 
 gradle bootRun
 > Reservation-client (Edge service) runs on 9999
