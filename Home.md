@@ -1,4 +1,4 @@
-# Welcome to the MHP Microservice-Ninjas (Wiki)!
+# Welcome to the Microservice-Ninjas (Wiki)!
 
 Our roadmap:
 - [Monitor an app (Hello cloud ninja)](https://github.com/PDLBDeveloper/MHP-Cloud-Ninjas/wiki/01_Monitor-an-app-(Hello-Cloud-Ninja))
