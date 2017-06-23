@@ -1,5 +1,5 @@
 
-Let's create our reservation microservice.
+Let's create our product registry microservice.
 
 Go [Spring magic box ](http://start.spring.io/) 
 
@@ -16,12 +16,12 @@ Dependencies:
 - Rest : Get all the Rest repositories 👍 
 
 ## Step by step
-- create entity "Reservation" 
-- create RepositoryRestResource "ReservationRepository"
+- create entity "Product" 
+- create RepositoryRestResource "ProductRegistry"
 - create CommandLineRunner "DummyCommandLineRunner"
 - create and inject test dummy data 
 
 gradle bootRun
 
-Thanks to spring boot - our reservation service is ready in nearly no time.
+Thanks to spring boot - our product registration service is ready in nearly no time.
 Well done. Congratulations 👍 
