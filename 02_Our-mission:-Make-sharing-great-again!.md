@@ -2,7 +2,7 @@
 Nice user friendly "CarVision", "Blockchain", "CleaningService", "Carpass","CarCertification", "MileageApproval" /whatever service. 
 
 ## Architecture MVP:
-- Reservation-Service
+- Product-Registry
 
 ## Technology stack
 - Spring Boot
