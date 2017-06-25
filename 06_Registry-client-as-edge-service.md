@@ -17,16 +17,16 @@ Dependencies:
 - HATEOAS : Hypermedia As The Engine Of Application State
 
 ## Step by step
-- create reservation-client project
+- create registry-client project
 - add application properties for name and config uri
 - change application to bootstrap.properties
 - enable discovery client
 - enable zuul proxy
 
 gradle bootRun
-> Reservation-client (Edge service) runs on 9999
+> Registry-client (Edge service) runs on 9999
 
-Go to http://localhost:9999/carsharing-reservation-service/reservations to see reservations
+Go to http://localhost:9999/product-registry-service/products to see products
 
 Thanks to zuul proxy - exposed public service created :)
 
