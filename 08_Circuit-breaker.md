@@ -8,9 +8,9 @@ We use our last project (client).
 - enable client for circuit breaker
 - add fallback method
 
-Cut of carsharing-reservation-service 
+Cut of product-registry-service 
 
-Go to: http://localhost:9999/reservations/names/
+Go to: http://localhost:9999/products/names/
 
 See the mighty empty list.
 
