@@ -19,7 +19,6 @@ Dependencies:
 ## Step by step
 - create registry-client project
 - add application properties for name and config uri
-- change application to bootstrap.properties
 - enable discovery client
 - enable zuul proxy
 
